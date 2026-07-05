@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(grep -iE \"^\\(user|lock|phone|mail|graduation-cap|calendar|id-card|credit-card|hash\\)\\\\.js$\")",
+      "Bash(sed -E 's/.*\\(const [A-Za-z]+\\)/\\\\1/')",
+      "Bash(npx tsc *)",
+      "Bash(npx eslint *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3000/auth/login)",
+      "Bash(break)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3000/auth/register)"
+    ]
+  }
+}
